@@ -13,3 +13,4 @@ make run     # make all lalu serve di :3000 (override dengan PORT=8080)
 - Frontend dev: `cd web && npm run dev` (proxies `/api` to `http://localhost:3000`)
 - `go build` requires `web/dist`; build the frontend first.
 - Agent rules and workflows live in `AGENTS.md` and `.agents/`.
+# zerohole
